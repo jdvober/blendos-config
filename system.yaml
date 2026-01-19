@@ -1,0 +1,145 @@
+track: plasma
+
+repo: https://pkg-repo.blendos.co
+
+arch-repo: https://geo.mirror.pkgbuild.com
+
+impl: https://github.com/blend-os/tracks/raw/main
+
+repo: https://pkg-repo.blendos.co
+
+services:
+  - switcheroo-control
+
+packages:
+  - alacritty
+  - alsa-plugins
+  - alsa-utils
+  - asciidoc
+  - audacity
+  - bash-language-server
+  - bat
+  - bitwarden
+  - btop
+  - cowsay
+  - discord
+  - distrobox
+  - dust
+  - evince
+  - fastfetch
+  - feh
+  - firefox
+  - fish
+  - font-manager
+  - fprintd
+  - fuse
+  - fx
+  - fzf
+  - gcc
+  - gimp
+  - git
+  - go
+  - go-tools
+  - gopls
+  - greetd
+  - gthumb
+  - imagemagick
+  - inkscape
+  - jedi-language-server
+  - jq
+  - keychain
+  - libreoffice
+  - lolcat
+  - lxappearance
+  - make
+  - mlocate
+  - mupdf
+  - nodejs
+  - npm
+  - ntfs-3g
+  - nvidia-dkms
+  - nvidia-prime
+  - obs-studio
+  - obsidian
+  - openssh
+  - otf-firamath
+  - p7zip
+  - pacman-contrib
+  - pandoc
+  - pavucontrol-qt
+  - python
+  - python-pip
+  - python-pynvim
+  - qtile
+  - rclone
+  - rdfind
+  - reflector
+  - ripgrep
+  - rofi
+  - rsnapshot
+  - rsync
+  - rustup
+  - samba
+  - scrot
+  - shutter
+  - starship
+  - steam
+  - switcheroo-control
+  - tar
+  - thunar
+  - thunar-archive-plugin
+  - thunar-media-tags-plugin
+  - thunar-volman
+  - tmux
+  - ttf-fira-code
+  - typescript-language-server
+  - unrar
+  - usbutils
+  - vi
+  - vlc
+  - w3m
+  - watchexec
+  - wget
+  - xarchiver
+  - xclip
+  - xf86-input-wacom
+  - xfce4-settings
+  - yaml-language-server
+  - yarn
+  - yazi
+  - zathura
+  - zathura-pdf-mupdf
+  - zoxide
+
+aur-packages:
+  ##########################
+  # Binaries (preferred)
+  ##########################
+  - autotrash
+  - bambustudio-bin
+  - coolercontrol
+  - deepin-screen-recorder
+  - f1multiviewer-bin
+  - f1mv-lights-integration-bin
+  - feishin-bin
+  - github-desktop-bin
+  - high-tide
+  - konsave
+  - lscolors-git
+  - lua-language-server-git
+  - neovim-nightly-bin
+  - tidal-hifi-bin
+  - visual-studio-code-bin
+  ##########################
+  # Must compile from source
+  ##########################
+  - moor
+  - openrazer-daemon
+  - polychromatic
+  - sddm-astronaut-theme
+  - thunar-dropbox
+  - thunar-shares-plugin
+  - thunar-vcs-plugin
+  - wezterm-git
+  - xboxdrv
+  - xpadneo-dkms
